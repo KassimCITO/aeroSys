@@ -16,7 +16,7 @@ python-dotenv==1.1.1
 reportlab==4.4.4
 SQLAlchemy==2.0.43
 typing_extensions==4.15.0
-Werkzeug==3.1.3
+Werkzeug==3.1.5
 xhtml2pdf==0.2.17
 weasyprint==66.0
 svglib==1.6.0
